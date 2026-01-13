@@ -1,5 +1,5 @@
-🛡️ Nexus Hash Pro
-Nexus Hash Pro is a high-performance, aesthetically striking cryptographic tool designed for file integrity verification and secure hashing. Built with a sleek Cyberpunk-inspired interface, it offers a seamless experience for developers, security professionals, and casual users alike.
+🛡️ Hash Master
+Hash Master is a high-performance, aesthetically striking cryptographic tool designed for file integrity verification and secure hashing. Built with a sleek Cyberpunk-inspired interface, it offers a seamless experience for developers, security professionals, and casual users alike.
 
 Created by: ✨ Jack Pink ✨
 
